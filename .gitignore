@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.idea/
+.vscode/
+
+# experiment artefacts
+results/lol_split/
+exp_root/
+*.pth
+*.ckpt

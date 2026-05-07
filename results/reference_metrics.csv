@@ -1,0 +1,10 @@
+method,AUC,TPR@1%FPR,TPR@0.1%FPR,ASR
+PSNR (baseline),0.8442,0.116,0.072,0.794
+rg_psnr,0.8476,0.092,0.052,0.782
+mink_low10_neg,0.865,0.1,0.068,0.79
+selfsim_mse_neg,0.7669,0.056,0.024,0.706
+RestoreRank,0.8685,0.13,0.1,0.808
+Bagged QR backbone (P2 stage),0.7971,0.124,0.084,0.7449
+Adaptive-k tail detector (P2 stage),0.6707,0.312,0.312,0.6563
+RestoreTail (transductive),0.7887,0.212,0.164,0.7423
+RestoreTail (per-query),0.7755,0.3,0.3,0.7446
